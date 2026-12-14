@@ -1,0 +1,17 @@
+{
+  "name": "ara488-roleta",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Gerador local de senhas e frases-senha em português, com entropia calculada e nada saindo da máquina.",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "serve": "node src/main.ts serve",
+    "grafico": "node src/main.ts grafico",
+    "test": "node --test tests/*.test.ts"
+  },
+  "license": "MIT"
+}
