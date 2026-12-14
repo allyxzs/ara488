@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+  <title>ARA 488 Roleta</title>
+  <polygon points="68,4 92,4 80,30" fill="#7b241c"/>
+  <g stroke="#7b4a21" stroke-width="3">
+    <path d="M80 80 L80 14 A66 66 0 0 1 113 22.8 Z" fill="#c0392b"/>
+    <path d="M80 80 L113 22.8 A66 66 0 0 1 137.2 47 Z" fill="#f4d03f"/>
+    <path d="M80 80 L137.2 47 A66 66 0 0 1 146 80 Z" fill="#229954"/>
+    <path d="M80 80 L146 80 A66 66 0 0 1 137.2 113 Z" fill="#2471a3"/>
+    <path d="M80 80 L137.2 113 A66 66 0 0 1 113 137.2 Z" fill="#ca6f1e"/>
+    <path d="M80 80 L113 137.2 A66 66 0 0 1 80 146 Z" fill="#8e44ad"/>
+    <path d="M80 80 L80 146 A66 66 0 0 1 47 137.2 Z" fill="#c0392b"/>
+    <path d="M80 80 L47 137.2 A66 66 0 0 1 22.8 113 Z" fill="#f4d03f"/>
+    <path d="M80 80 L22.8 113 A66 66 0 0 1 14 80 Z" fill="#229954"/>
+    <path d="M80 80 L14 80 A66 66 0 0 1 22.8 47 Z" fill="#2471a3"/>
+    <path d="M80 80 L22.8 47 A66 66 0 0 1 47 22.8 Z" fill="#ca6f1e"/>
+    <path d="M80 80 L47 22.8 A66 66 0 0 1 80 14 Z" fill="#8e44ad"/>
+  </g>
+  <circle cx="80" cy="80" r="66" fill="none" stroke="#7b4a21" stroke-width="7"/>
+  <circle cx="80" cy="80" r="27" fill="#fdf6e3" stroke="#7b4a21" stroke-width="4"/>
+  <text x="80" y="76" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="15" fill="#7b241c">ARA</text>
+  <text x="80" y="94" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="16" fill="#b7950b">488</text>
+</svg>
